@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable obj_01
+drawable obj_02
+drawable obj_03
+drawable obj_04
+drawable obj_05
+drawable obj_06
+drawable obj_07
+drawable obj_08
+drawable obj_09
+drawable obj_10
+drawable obj_11
+drawable obj_12
+drawable obj_13
+drawable obj_14
+drawable obj_15
+drawable obj_16
+drawable obj_17
+drawable obj_18
+drawable obj_19
+drawable obj_20
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.StarAtlas
